@@ -41,9 +41,7 @@ submission
 ## Business Dashboard
 Dashboard dibuat menggunakan **Looker Studio** dengan sumber data `data_dashboard.csv` (hasil dari `notebook.ipynb`).
 
-Link dashboard: **<LINK LOOKER STUDIO>** (akses diatur ke *Anyone with the link can view*).
-
-Screenshot: `<username_dicoding>-dashboard.png`
+Link dashboard: **https://datastudio.google.com/reporting/e71690dc-75f8-4922-84d4-80a5b950d8aa** (akses diatur ke *Anyone with the link can view*).
 
 Isi dashboard:
 - **Scorecard**: total mahasiswa, jumlah & persentase dropout, persentase lulus, rata-rata nilai.
@@ -75,7 +73,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Link prototype (Streamlit Community Cloud): **<LINK STREAMLIT>**
+Link prototype (Streamlit Community Cloud): **https://permasalahan-edutech-fnvqfftcgycp58gr8ejjm7.streamlit.app/**
 
 Cara pemakaian: isi profil, kondisi keuangan, dan performa akademik mahasiswa, lalu klik **Prediksi**. Aplikasi menampilkan probabilitas dropout dan kategori risiko (rendah/sedang/tinggi) beserta saran tindak lanjut.
 
