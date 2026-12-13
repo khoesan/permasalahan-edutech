@@ -53,7 +53,10 @@ submission
 ├── app.py
 ├── requirements.txt
 ├── README.md
-└── <username_dicoding>-dashboard.png
+├── <khoesan_dicoding>-dashboard-1.png
+├── <khoesan_dicoding>-dashboard-2.png
+├── <khoesan_dicoding>-dashboard-3.png
+└── <khoesan_dicoding>-dashboard-4.png
 ```
 
 ## Business Dashboard
