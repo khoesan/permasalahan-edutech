@@ -1,0 +1,19 @@
+{
+  "features": [
+    "Course",
+    "Tuition_fees_up_to_date",
+    "Debtor",
+    "Scholarship_holder",
+    "Age_at_enrollment",
+    "Admission_grade",
+    "Curricular_units_1st_sem_enrolled",
+    "Curricular_units_1st_sem_approved",
+    "Curricular_units_1st_sem_grade",
+    "Curricular_units_2nd_sem_enrolled",
+    "Curricular_units_2nd_sem_approved",
+    "Curricular_units_2nd_sem_grade"
+  ],
+  "threshold": 0.25,
+  "threshold_high": 0.7,
+  "model": "Logistic Regression"
+}
