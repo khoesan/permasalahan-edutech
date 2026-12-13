@@ -61,8 +61,6 @@ Dashboard dibuat dengan **Looker Studio** untuk memantau performa mahasiswa dan 
 
 Link dashboard: **https://datastudio.google.com/reporting/e71690dc-75f8-4922-84d4-80a5b950d8aa** (akses: *Anyone with the link can view*)
 
-![Dashboard](<khoesan_dicoding>-dashboard-1.png)(<khoesan_dicoding>-dashboard-2.png)(<khoesan_dicoding>-dashboard-3.png)(<khoesan_dicoding>-dashboard-4.png)
-
 **Definisi penting**
 - **Dropout rate** = Dropout / (Dropout + Graduate) = **39.1%** dari 3630 mahasiswa berstatus akhir. Mahasiswa *Enrolled* (794) tidak dihitung karena belum punya hasil akhir. Jika memakai seluruh 4424 mahasiswa sebagai penyebut, angkanya 32.1%.
 - **Tingkat risiko** hanya diberikan kepada mahasiswa *Enrolled* (skor out-of-sample dari model): **Rendah** < 0.25, **Sedang** 0.25 sampai < 0.70, **Tinggi** >= 0.70. Aturan ini sama dengan prototype Streamlit.
