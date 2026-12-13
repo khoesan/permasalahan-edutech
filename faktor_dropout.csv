@@ -1,0 +1,18 @@
+Faktor,Kategori,Label,Jumlah_mahasiswa,Jumlah_dropout,Dropout_rate
+Status biaya kuliah,Menunggak,Status biaya kuliah: Menunggak,486,457,0.9403
+Status debitur,Debitur,Status debitur: Debitur,413,312,0.7554
+Kelompok usia,26-30,Kelompok usia: 26-30,326,229,0.7025
+Kelompok usia,>30,Kelompok usia: >30,578,355,0.6142
+Gender,Laki-laki,Gender: Laki-laki,1249,701,0.5612
+Kelompok usia,23-25,Kelompok usia: 23-25,257,144,0.5603
+Jam kuliah,Kelas malam,Jam kuliah: Kelas malam,408,207,0.5074
+Beasiswa,Non-beasiswa,Beasiswa: Non-beasiswa,2661,1287,0.4837
+Perantau,Bukan perantau,Perantau: Bukan perantau,1637,752,0.4594
+Jam kuliah,Kelas siang,Jam kuliah: Kelas siang,3222,1214,0.3768
+Status debitur,Bukan debitur,Status debitur: Bukan debitur,3217,1109,0.3447
+Perantau,Perantau,Perantau: Perantau,1993,669,0.3357
+Kelompok usia,20-22,Kelompok usia: 20-22,848,284,0.3349
+Status biaya kuliah,Lunas,Status biaya kuliah: Lunas,3144,964,0.3066
+Gender,Perempuan,Gender: Perempuan,2381,720,0.3024
+Kelompok usia,<=19,Kelompok usia: <=19,1621,409,0.2523
+Beasiswa,Penerima beasiswa,Beasiswa: Penerima beasiswa,969,134,0.1383
